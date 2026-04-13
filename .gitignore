@@ -1,0 +1,47 @@
+# Unreal Engine generated folders
+Binaries/
+Build/
+Intermediate/
+Saved/
+DerivedDataCache/
+
+# Unreal Engine compiled files
+*.pdb
+*.exp
+*.lib
+*.obj
+*.o
+
+# Visual Studio files
+.vs/
+*.sln
+*.suo
+*.user
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+# Rider IDE
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Packaging output
+*.pak
+*.sig
+*.ucas
+*.utoc
+
+# Crash reports
+CrashReportClient/
+
+# Logs
+*.log
+
+# Backup files
+*.bak
+*.backup
